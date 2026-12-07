@@ -1,23 +1,68 @@
-# Sonam Patil — Developer Portfolio
+# Sonam Patil | Developer Portfolio
 
-A responsive, dark editorial-style portfolio built with HTML, CSS, and JavaScript.
+Welcome to my developer portfolio! I am a Computer Science and Engineering graduate with a specialization in Artificial Intelligence and Machine Learning. I am passionate about Python development, web technologies, and building practical software solutions.
 
-## Run locally
-1. Extract the ZIP.
-2. Open this folder in VS Code.
+## About Me
+
+- Interested in Python Development, Software Development, and AI/ML.
+- Skilled in developing web applications using Python, Flask, HTML, CSS, and JavaScript.
+- Familiar with SQL, MySQL, Machine Learning, and AWS.
+- Always eager to learn new technologies and improve my development skills.
+
+## Technical Skills
+
+- **Programming:** Python, JavaScript, SQL
+- **Web Development:** HTML, CSS, Bootstrap, Tailwind CSS, Flask
+- **AI/ML:** TensorFlow, Keras, Pandas, NumPy, Streamlit
+- **Database:** MySQL, SQLite
+- **Cloud & Tools:** AWS, Git, GitHub, VS Code
+
+## Featured Projects
+
+### 1. PeopleDesk – Employee Management System with HR Chatbot
+- Developed an employee management application using Python, Flask, JavaScript, and MySQL.
+- Implemented employee record management and role-based access.
+- Added an HR chatbot for basic employee support.
+- **Repository:** [View on GitHub](https://github.com/Sonampatil18/PeopleDesk-Employee-Management-System)
+
+### 2. Stock Price Prediction System
+- Built a stock price prediction project using Python, LSTM, TensorFlow, and Streamlit.
+- Explored historical stock data and news sentiment analysis.
+- **Repository:** Link to be added.
+
+### 3. Serverless Notes Application
+- Developed a serverless notes application using AWS Lambda, S3, and API Gateway.
+- Implemented note creation and retrieval using AWS services.
+- **Repository:** Link to be added.
+
+## Certifications
+
+- GenAI Powered Data Analytics – Tata & Forage
+- AWS with Python – SSPU & Capgemini
+- Tableau Certification – Simplilearn
+- 30 Python Projects in 30 Days – SkillBhavan
+- JLPT N5 – Basic Japanese Proficiency
+
+## Run Locally
+
+1. Clone or download this repository.
+2. Open the project folder in VS Code.
 3. Open `index.html` in a browser, or use the Live Server extension.
 
 ## Publish with GitHub Pages
-1. Create a GitHub repository for your portfolio.
-2. Upload `index.html`, `styles.css`, and `script.js` to the repository root.
-3. Go to **Settings → Pages**.
-4. Choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
 
-## Profile links
-- GitHub: https://github.com/Sonampatil18
-- LinkedIn: https://www.linkedin.com/in/sonam-patil-a45512257
+1. Open repository Settings.
+2. Select Pages.
+3. Choose **Deploy from a branch**.
+4. Select `main` and `/ (root)`.
+5. Click Save.
 
-## Before publishing
-- Confirm you are comfortable displaying your phone number publicly.
-- Add repository URLs for Stock Price Prediction and Serverless Notes when ready.
-- Review project descriptions and skills so they match your actual experience.
+## Connect With Me
+
+- **GitHub:** [Sonampatil18](https://github.com/Sonampatil18)
+- **LinkedIn:** [Sonam Patil](https://www.linkedin.com/in/sonam-patil-a45512257)
+- **Email:** srpatil445@gmail.com
+
+---
+
+Thank you for visiting my portfolio!
